@@ -107,3 +107,38 @@ footer.site .wrap{display:block}
 footer.site strong{color:var(--mustard-lt)}
 footer.site a{color:var(--mustard-lt)}
 footer.site .fine{font-family:"PlexMono",ui-monospace,monospace;font-size:11px;letter-spacing:.08em;color:#C9B896;margin-top:8px;text-transform:uppercase}
+
+/* ---------- more books by Levenspiel ESP (cross-promo) ---------- */
+.morebooks{margin:34px 0 8px;padding-top:24px;border-top:2px solid var(--deep)}
+.morebooks h2{margin-top:0}
+.morebooks .mb-intro{font-size:18px;color:var(--muted);margin:0 0 16px}
+.bookgrid{display:grid;grid-template-columns:1fr;gap:18px;margin:18px 0 22px}
+@media(min-width:760px){.bookgrid{grid-template-columns:1fr 1fr}}
+.bookcard{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:start;background:var(--ivory);
+  border:3px solid var(--deep);border-radius:16px;padding:16px 18px 18px;box-shadow:6px 6px 0 var(--mustard)}
+.bookcard .bookcover img{display:block;width:100%;height:auto;border-radius:8px;border:2px solid var(--deep);box-shadow:4px 4px 0 var(--coral)}
+.bookcard h3{font-family:"Fraunces",Georgia,serif;font-weight:900;font-size:21px;line-height:1.15;margin:0 0 6px;color:var(--deep)}
+.bookcard .bookhook{font-size:15.5px;line-height:1.42;color:var(--muted);margin:0 0 8px}
+.bookcard .bookprice{font-family:"PlexMono",ui-monospace,monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--deep);margin:0 0 10px}
+.bookcard .bookprice b{color:var(--coral-dk)}
+.bookcard .bookbtns{display:flex;flex-wrap:wrap;gap:8px}
+.bookcard .bbtn{display:inline-block;background:var(--mustard);color:var(--deep);font-family:"PlexMono",ui-monospace,monospace;
+  font-weight:600;font-size:12px;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;padding:9px 12px;border-radius:10px;border:2px solid var(--mustard-lt)}
+.bookcard .bbtn:hover{filter:brightness(1.05)}
+.bookcard .bbtn.alt{background:var(--ivory);border-color:var(--deep)}
+.bookpromo{display:inline-block;font-family:"PlexMono",ui-monospace,monospace;font-weight:600;font-size:12px;letter-spacing:.05em;
+  text-transform:uppercase;background:var(--coral);color:var(--ivory);border:2px solid var(--deep);border-radius:99px;padding:4px 10px;margin:0 0 8px}
+.allbooks{background:var(--ivory);border:2px solid var(--deep);border-radius:16px;padding:16px 18px;margin:0 0 8px}
+.allbooks h3{margin:0 0 6px;font-size:21px}
+.allbooks ul{list-style:none;margin:0;padding:0}
+.allbooks li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.allbooks li:last-child{border-bottom:0;padding-bottom:0}
+.allbooks .ab-title{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:18px;color:var(--deep)}
+.allbooks .ab-this{font-family:"PlexMono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--coral-dk);font-weight:600;margin-left:4px}
+.allbooks .ab-free{display:inline-block;font-family:"PlexMono",ui-monospace,monospace;font-size:11px;letter-spacing:.05em;text-transform:uppercase;
+  background:var(--coral);color:var(--ivory);border-radius:99px;padding:2px 8px;margin-left:4px;vertical-align:2px}
+.allbooks .ab-links{display:block;margin-top:3px;font-family:"PlexMono",ui-monospace,monospace;font-size:12px;letter-spacing:.03em;text-transform:uppercase}
+.allbooks .ab-links a{font-weight:600;color:var(--coral-dk)}
+.allbooks .ab-old .ab-title{font-size:16px}
+.buy a.mb-jump{color:var(--mustard-lt);font-weight:700}
+@media(max-width:480px){.bookcard{grid-template-columns:88px 1fr;gap:12px}}
