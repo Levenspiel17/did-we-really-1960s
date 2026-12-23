@@ -142,3 +142,10 @@ footer.site .fine{font-family:"PlexMono",ui-monospace,monospace;font-size:11px;l
 .allbooks .ab-old .ab-title{font-size:16px}
 .buy a.mb-jump{color:var(--mustard-lt);font-weight:700}
 @media(max-width:480px){.bookcard{grid-template-columns:88px 1fr;gap:12px}}
+
+/* ---------- honest review ask (Amazon) — added 2026-12-23 ---------- */
+.reviewask{margin:34px 0 0;padding:20px 22px 22px;background:var(--ivory);border:3px solid var(--deep);border-left:10px solid var(--coral);border-radius:18px;box-shadow:6px 6px 0 var(--mustard)}
+.reviewask .rv-kicker{font-family:"PlexMono",ui-monospace,monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);margin:0 0 6px}
+.reviewask h2{margin:0 0 8px}
+.reviewask p.rv-text{font-size:18px;line-height:1.5;color:var(--deep);margin:0 0 14px}
+.reviewask .btn{margin:6px 0 0}
