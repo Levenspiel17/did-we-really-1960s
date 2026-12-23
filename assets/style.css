@@ -148,4 +148,5 @@ footer.site .fine{font-family:"PlexMono",ui-monospace,monospace;font-size:11px;l
 .reviewask .rv-kicker{font-family:"PlexMono",ui-monospace,monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);margin:0 0 6px}
 .reviewask h2{margin:0 0 8px}
 .reviewask p.rv-text{font-size:18px;line-height:1.5;color:var(--deep);margin:0 0 14px}
-.reviewask .btn{margin:6px 0 0}
+.reviewask .btn{margin:6px 0 0;text-align:center}
+@media(max-width:560px){.reviewask .btn{display:block}}
