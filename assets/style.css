@@ -108,7 +108,7 @@ footer.site strong{color:var(--mustard-lt)}
 footer.site a{color:var(--mustard-lt)}
 footer.site .fine{font-family:"PlexMono",ui-monospace,monospace;font-size:11px;letter-spacing:.08em;color:#C9B896;margin-top:8px;text-transform:uppercase}
 
-/* ---------- more books by Levenspiel ESP (cross-promo) ---------- */
+/* ---------- more books from our imprints (cross-promo) ---------- */
 .morebooks{margin:34px 0 8px;padding-top:24px;border-top:2px solid var(--deep)}
 .morebooks h2{margin-top:0}
 .morebooks .mb-intro{font-size:18px;color:var(--muted);margin:0 0 16px}
